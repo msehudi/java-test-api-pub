@@ -1,0 +1,11 @@
+{
+  "body": {
+    "content": "ewogICJuYW1lIjogIkxhcHRvcCIsCiAgImRlc2NyaXB0aW9uIjogIkhpZ2gtcGVyZm9ybWFuY2UgbGFwdG9wIiwKICAicHJpY2UiOiA5OTkuOTksCiAgInF1YW50aXR5IjogMTAKfQ==",
+    "file": false,
+    "fileSize": false
+  },
+  "headers": {},
+  "method": "GET",
+  "title": "Get Products",
+  "url": "http://localhost:8080/api/products"
+}
